@@ -2,5 +2,8 @@
 print("Bem vinda, Natalina!")
 
 print("Informe o seu nome: ")
-nome = input("Nome: ")
-print("Bem vindo(a), " + nome)
+NOME = input("Nome: ")
+
+SOBRENOME = input("Informe o seu sobrenome: ")
+
+print("Bem vindo(a), " + NOME + " " + SOBRENOME)

@@ -1,0 +1,22 @@
+FUNCIONARIO_1 = {
+    "Nome": "Ana",
+    "Idade": 28,
+    "Cargo": "Desenvolvedora"
+}
+
+FUNCIONARIO_2 = {
+    "Nome": "Carlos",
+    "Idade": 31,
+    "Cargo": "Analista"
+}
+
+FUNCIONARIO_3 = {
+    "Nome": "Bia",
+    "Idade": 31,
+    "Cargo": "Estagiária"
+}
+
+PESSOAS = [FUNCIONARIO_1, FUNCIONARIO_2, FUNCIONARIO_3]
+print("Nome da primeira pessoa:", FUNCIONARIO_1["Nome"])
+print("Cargo de Carlos:", FUNCIONARIO_2["Cargo"])
+print("Idade de Bia:", FUNCIONARIO_3["Idade"])

@@ -30,5 +30,5 @@ print(PRODUTO_2["Preço"])
 # 3. Altere o estoque do último produto para 9:
 PRODUTO_3["Estoque"] = 9
 
-# 4. Imprima a lista de dicionários atualizada no terminal
+# 4. Imprima a lista de dicionários atualizada no terminal:
 print(PRODUTOS)

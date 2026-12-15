@@ -18,11 +18,11 @@ FUNCIONARIO_3 = {
 
 PESSOAS = [FUNCIONARIO_1, FUNCIONARIO_2, FUNCIONARIO_3]
 
-# 1. Qual é o nome da primeira pessoa?
+#1. Qual é o nome da primeira pessoa?
 print("Nome da primeira pessoa:", FUNCIONARIO_1["Nome"])
 
-# 2. Qual é o cargo de Carlos?
+#2. Qual é o cargo de Carlos?
 print("Cargo de Carlos:", FUNCIONARIO_2["Cargo"])
 
-# 3. Qual é a idade de Bia?
+#3. Qual é a idade de Bia?
 print("Idade de Bia:", FUNCIONARIO_3["Idade"])
